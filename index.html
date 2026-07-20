@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Seletor de Viagem</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grid-container main-wrapper">
+    <div class="carousel-container">
+        <!-- Opção: Ida e Volta -->
+        <div class="chui-chip chip-option active" data-value="ida-e-volta">
+            <label class="chui-label">Ida e volta</label>
+            <input type="radio" name="tipo-viagem" class="hidden-input" checked>
+        </div>
+
+        <!-- Opção: Só Ida -->
+        <div class="chui-chip chip-option" data-value="so-ida">
+            <label class="chui-label">Só ida</label>
+            <input type="radio" name="tipo-viagem" class="hidden-input">
+        </div>
+
+        <!-- Opção: Vários Destinos -->
+        <div class="chui-chip chip-option" data-value="varios-destinos">
+            <label class="chui-label">Vários destinos</label>
+            <input type="radio" name="tipo-viagem" class="hidden-input">
+        </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- Opção Extra: Combo -->
+    <div class="chui-chip chip-combo" id="combo-option">
+        <label class="chui-label">Voo + Hospedagem</label>
+        <input type="checkbox" class="hidden-input">
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
